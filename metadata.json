@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AutoParts Pro - Gestión de Recambios",
+  "description": "Una aplicación profesional para la gestión de pedidos de recambios, permitiendo rastrear el estado desde la solicitud hasta la recepción en almacén.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
